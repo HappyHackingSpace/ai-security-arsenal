@@ -17,7 +17,7 @@ concurrency:
 jobs:
   pr:
     if: github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'new tool')
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || 'hhs' }}
     timeout-minutes: 5
     permissions:
       contents: write # push the add-tool/issue-N branch
