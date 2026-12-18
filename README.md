@@ -6,6 +6,8 @@
 
 </div>
 
+English · [Kurmancî](README.kmr.md)
+
 ## Contents
 
 - **[Attack AI](#attack-ai)** `78`

@@ -1,0 +1,3 @@
+[files]
+# README.md is generated from upstream repo names and descriptions, whose spelling we do not control.
+extend-exclude = ["README.md", "README.kmr.md"]
