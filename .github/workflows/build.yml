@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || 'hhs' }}
     timeout-minutes: 10
     permissions:
       contents: write # commit the regenerated README.md to main
@@ -55,7 +55,7 @@ jobs:
   pages:
     if: needs.build.outputs.public == 'true'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || 'hhs' }}
     timeout-minutes: 10
     permissions:
       pages: write # publish the site
