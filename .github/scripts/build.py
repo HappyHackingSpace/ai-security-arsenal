@@ -137,7 +137,7 @@ def main():
                      shield("categories", str(len(cats)), "blue", ".github/CONTRIBUTING.md#categories"),
                      shield("updated", date.today().isoformat(), "green", "../../commits/main"),
                      shield("suggest", "a tool", "orange", ISSUE)]), "",
-           "</div>", ""]
+           "</div>", "", "English · [Kurmancî](README.kmr.md)", ""]
     out += ["## Contents", ""]
     for g in groups:  # TOC: group → categories, with tool counts
         gc = [c for c in cats if c["group"] == g]
